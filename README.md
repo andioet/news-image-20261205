@@ -1,7 +1,12 @@
 # news-image-20261205 — The World in One Day
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/andioet/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/andioet/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 make.fun entry for **"Sum up 5 December's world news in one image"**
 (competition `news-image-20261205`, deadline 2026-12-07 00:00 UTC).
+Bounty page: https://make.fun/bounty/news-image-20261205
 
 ## What it is
 
@@ -40,3 +45,7 @@ python3 build_image.py   # regenerates entry.png
 ## Licence
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=c3aget92&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
